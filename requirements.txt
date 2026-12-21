@@ -1,6 +1,6 @@
 mcp==2.3.0
 fastmcp==4.1.1
-gradio==6.30.0
+gradio==6.32.0
 pydantic==2.14.1
 jsonschema==4.26.0
 openai==2.6.1
